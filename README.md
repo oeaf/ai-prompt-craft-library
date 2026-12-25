@@ -29,6 +29,7 @@
 | 2026-12-24 | 视频 | [NPR×PBR 分区域混合渲染游戏 PV（Cara卡拉）](prompts/2026-12-24-npr-pbr-game-pv-caravfxaigc.md) | 面部头发 100% NPR、服装环境 100% PBR 分工写死，材质写物理行为，物态变化当招式，分镜到秒带焦距 |
 | 2026-12-25 | 游戏 | [单文件 3D 小游戏 STILLBREAK（JasonMichalas）](prompts/2026-12-25-stillbreak-single-file-game-jasonmichalas.md) | 先写体验命题再写场景，七地点逐个锚点，本版范围与失败重生单独成节，无尽模式以修订节追加 |
 | 2026-12-25 | 视频 | [橡胶人通勤记 · 逐镜复刻稿（Eva @e2iwe）](prompts/2026-12-25-rubber-commute-shot-by-shot-e2iwe.md) | 39 秒短片拆 34 镜，每镜生图+视频双提示词；先提炼「受力点固定、只夸张一个动作」规律再逐镜，时间码对齐剪辑表 |
+| 2026-12-25 | 生图 | [Muse 自然实拍自拍 3000 字提示词（@noahvisualsx）](prompts/2026-12-25-muse-realistic-selfie-3000-noahvisualsx.md) | 先定氛围方向再堆细节，脸与妆分开、发型写结构量化、服装按打版顺序、姿势与相机分离且给数值锚点，故意降画质、负面逐条点名翻车项 |
 
 ## 怎么用这个库
 
