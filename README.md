@@ -1,0 +1,34 @@
+# AI 提示词写法库 · ai-prompt-craft-library
+
+> ⭐ **Support This Project**
+>
+> [![GitHub stars](https://img.shields.io/github/stars/oeaf/ai-prompt-craft-library?style=social)](https://github.com/oeaf/ai-prompt-craft-library)
+> [![GitHub forks](https://img.shields.io/github/forks/oeaf/ai-prompt-craft-library?style=social)](https://github.com/oeaf/ai-prompt-craft-library)
+>
+> 如果这个项目对你有用，欢迎点个 ⭐ Star！你的支持是我持续更新的动力 ❤️
+
+专门收藏**写得好的提示词本身**——不是收藏工具，也不是收藏教程，而是收藏「这种提示词为什么有效、以后怎么照这个方式写」。
+
+每篇固定三段：
+
+1. **原文**：完整保留，出处链接写在文件头，版权归原作者。
+2. **写法拆解**：这篇好在哪，逐条说清结构与手法。
+3. **可复用骨架**：抽成换题材可套的模板，下次写同类提示词直接套。
+
+## 收录规则
+
+- 只收成体系、成品效果已被验证的好提示词（有成片/成品对照优先），零散金句不收。
+- 每篇一个文件，放在 `prompts/`，文件名 `YYYY-MM-DD-主题-作者.md`。
+- 新篇追加时同步更新下面目录；分类（视频 / 生图 / 游戏 / 写作）在目录表里标注。
+- 原文只作学习参考；商用或再发布前请确认原作者授权。
+
+## 目录
+
+| 日期 | 分类 | 提示词 | 一句话 |
+| --- | --- | --- | --- |
+| 2026-12-24 | 视频 | [NPR×PBR 分区域混合渲染游戏 PV（Cara卡拉）](prompts/2026-12-24-npr-pbr-game-pv-caravfxaigc.md) | 面部头发 100% NPR、服装环境 100% PBR 分工写死，材质写物理行为，物态变化当招式，分镜到秒带焦距 |
+| 2026-12-25 | 游戏 | [单文件 3D 小游戏 STILLBREAK（JasonMichalas）](prompts/2026-12-25-stillbreak-single-file-game-jasonmichalas.md) | 先写体验命题再写场景，七地点逐个锚点，本版范围与失败重生单独成节，无尽模式以修订节追加 |
+
+## 怎么用这个库
+
+写新提示词前先翻目录找同类：套它的骨架，换你的题材、角色与场景；拆解里点名的手法（渲染分工、材质物理、负面逐条点名、范围边界）逐项对照自查。不要原样照搬原文内容——学的是写法。
