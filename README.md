@@ -33,6 +33,7 @@
 | 2026-12-25 | 生图 | [七段式电影感人像提示词（@Alexvhyn）](prompts/2026-12-25-seven-part-cinematic-portrait-alexvhyn.md) | 学 Noah 后摸索的模块化打法：主体极简锚点不堆五官、瞬时动作、视线微表情、材质、故事道具、微观场景方向光、焦段胶片，与 3000 字量化派互为对照 |
 | 2026-12-25 | 视频 | [Muse 视频生成前置导演流程提示词（@Juzi6869）](prompts/2026-12-25-muse-video-director-workflow-juzi6869.md) | 生成前九步闸门：九宫格分镜图实出、一致性锁定、风险分级预检、连续性逐对查、未确认不调用模型不耗额度 |
 | 2026-12-25 | 视频 | [人物定妆参考图锁脸法（@HadiATG666）](prompts/2026-12-25-character-sheet-lock-face-hadiatg666.md) | 先做多角度+9表情定妆图当身份证、双图上传、动作按秒拆、负面逐条点名；脸变先修参考图不重抽 |
+| 2026-12-27 | 写作 | [Cloudflare Worker 从零部署指令提示词（Warp.yaml 节点订阅服务）](prompts/2026-12-27-cloudflare-worker-deploy-agent-prompt.md) | 先给参照仓库再给任务，命名避风控与不动存量项目写第一条，绑定名大小写逐项写死，部署后自动初始化双凭证，接口实测吐清单才交付三件套 |
 
 ## 怎么用这个库
 
