@@ -36,6 +36,7 @@
 | 2026-12-25 | 视频 | [人物定妆参考图锁脸法（@HadiATG666）](prompts/2026-12-25-character-sheet-lock-face-hadiatg666.md) | 先做多角度+9表情定妆图当身份证、双图上传、动作按秒拆、负面逐条点名；脸变先修参考图不重抽 |
 | 2026-12-27 | 写作 | [Cloudflare Worker 从零部署指令提示词（Warp.yaml 节点订阅服务）](prompts/2026-12-27-cloudflare-worker-deploy-agent-prompt.md) | 先给参照仓库再给任务，命名避风控与不动存量项目写第一条，绑定名大小写逐项写死，部署后自动初始化双凭证，接口实测吐清单才交付三件套 |
 | 2026-12-29 | 生图 | [Midjourney 风格图鉴 10 套（Leo @double_burger_2）](prompts/2026-12-29-midjourney-style-atlas-10-double-burger-2.md) | 风格交给 --p/--sref 代码、中文提示词只写主体+光影质感锚点，每套带四色配比与同码3题材实测，选码先筛色系再试一张 |
+| 2026-12-30 | 游戏 | [网页游戏画面升级 5 个渲染术语提示词（@mikewty，@Jackmudr 转述）](prompts/2026-12-30-game-rendering-terms-5-mikewty.md) | 别说「更真实更高级」，用体积光/PBR/平面反射/大气透视/电影景深点名渲染技术，逐项实现+截图对比+查帧率 |
 
 ## 怎么用这个库
 
