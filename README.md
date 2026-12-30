@@ -29,11 +29,13 @@
 | 2026-12-24 | 视频 | [NPR×PBR 分区域混合渲染游戏 PV（Cara卡拉）](prompts/2026-12-24-npr-pbr-game-pv-caravfxaigc.md) | 面部头发 100% NPR、服装环境 100% PBR 分工写死，材质写物理行为，物态变化当招式，分镜到秒带焦距 |
 | 2026-12-25 | 游戏 | [单文件 3D 小游戏 STILLBREAK（JasonMichalas）](prompts/2026-12-25-stillbreak-single-file-game-jasonmichalas.md) | 先写体验命题再写场景，七地点逐个锚点，本版范围与失败重生单独成节，无尽模式以修订节追加 |
 | 2026-12-25 | 视频 | [橡胶人通勤记 · 逐镜复刻稿（Eva @e2iwe）](prompts/2026-12-25-rubber-commute-shot-by-shot-e2iwe.md) | 39 秒短片拆 34 镜，每镜生图+视频双提示词；先提炼「受力点固定、只夸张一个动作」规律再逐镜，时间码对齐剪辑表 |
+
 | 2026-12-25 | 生图 | [Muse 自然实拍自拍 3000 字提示词（@noahvisualsx）](prompts/2026-12-25-muse-realistic-selfie-3000-noahvisualsx.md) | 先定氛围方向再堆细节，脸与妆分开、发型写结构量化、服装按打版顺序、姿势与相机分离且给数值锚点，故意降画质、负面逐条点名翻车项 |
 | 2026-12-25 | 生图 | [七段式电影感人像提示词（@Alexvhyn）](prompts/2026-12-25-seven-part-cinematic-portrait-alexvhyn.md) | 学 Noah 后摸索的模块化打法：主体极简锚点不堆五官、瞬时动作、视线微表情、材质、故事道具、微观场景方向光、焦段胶片，与 3000 字量化派互为对照 |
 | 2026-12-25 | 视频 | [Muse 视频生成前置导演流程提示词（@Juzi6869）](prompts/2026-12-25-muse-video-director-workflow-juzi6869.md) | 生成前九步闸门：九宫格分镜图实出、一致性锁定、风险分级预检、连续性逐对查、未确认不调用模型不耗额度 |
 | 2026-12-25 | 视频 | [人物定妆参考图锁脸法（@HadiATG666）](prompts/2026-12-25-character-sheet-lock-face-hadiatg666.md) | 先做多角度+9表情定妆图当身份证、双图上传、动作按秒拆、负面逐条点名；脸变先修参考图不重抽 |
 | 2026-12-27 | 写作 | [Cloudflare Worker 从零部署指令提示词（Warp.yaml 节点订阅服务）](prompts/2026-12-27-cloudflare-worker-deploy-agent-prompt.md) | 先给参照仓库再给任务，命名避风控与不动存量项目写第一条，绑定名大小写逐项写死，部署后自动初始化双凭证，接口实测吐清单才交付三件套 |
+| 2026-12-29 | 生图 | [Midjourney 风格图鉴 10 套（Leo @double_burger_2）](prompts/2026-12-29-midjourney-style-atlas-10-double-burger-2.md) | 风格交给 --p/--sref 代码、中文提示词只写主体+光影质感锚点，每套带四色配比与同码3题材实测，选码先筛色系再试一张 |
 
 ## 怎么用这个库
 
